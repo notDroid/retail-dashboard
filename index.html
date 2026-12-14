@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@6"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@7"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "vconcat": [{"hconcat": [{"mark": {"type": "bar"}, "encoding": {"color": {"field": "sep_to_nov", "legend": null, "type": "nominal"}, "tooltip": [{"field": "year", "type": "quantitative"}, {"field": "month", "type": "quantitative"}, {"field": "revenue", "type": "quantitative"}], "x": {"field": "date", "timeUnit": "yearmonth", "title": null, "type": "ordinal"}, "y": {"field": "revenue", "title": null, "type": "quantitative"}}, "height": 220, "title": "1. Revenue per month (\u00a3)", "width": 420}, {"mark": {"type": "bar"}, "encoding": {"color": {"field": "sep_to_nov", "legend": null, "type": "nominal"}, "tooltip": [{"field": "year", "type": "quantitative"}, {"field": "month", "type": "quantitative"}, {"field": "orders", "type": "quantitative"}], "x": {"field": "date", "timeUnit": "yearmonth", "title": null, "type": "ordinal"}, "y": {"field": "orders", "title": null, "type": "quantitative"}}, "height": 220, "title": "2. Orders per month", "width": 420}], "data": {"name": "data-808173414137235fdcafc1ed3e403b7f"}}, {"hconcat": [{"data": {"name": "data-808173414137235fdcafc1ed3e403b7f"}, "mark": {"type": "bar"}, "encoding": {"color": {"field": "sep_to_nov", "legend": null, "type": "nominal"}, "tooltip": [{"field": "year", "type": "quantitative"}, {"field": "month", "type": "quantitative"}, {"field": "avg_order_value", "type": "quantitative"}], "x": {"field": "date", "timeUnit": "yearmonth", "title": null, "type": "ordinal"}, "y": {"field": "avg_order_value", "title": null, "type": "quantitative"}}, "height": 220, "title": "3. Average order value (\u00a3)", "width": 420}, {"data": {"name": "data-cf6a15a8f1aa3e88f109c9b318802901"}, "mark": {"type": "bar"}, "encoding": {"color": {"field": "variable", "scale": {"range": ["green", "purple"]}, "title": null, "type": "nominal"}, "tooltip": [{"field": "year", "type": "quantitative"}, {"field": "variable", "type": "nominal"}, {"field": "value", "type": "quantitative"}], "x": {"axis": {"labelAngle": 0}, "field": "year", "title": null, "type": "ordinal"}, "xOffset": {"field": "variable", "type": "nominal"}, "y": {"field": "value", "title": null, "type": "quantitative"}}, "height": 220, "title": "4. Sep-Nov vs other months (% change)", "width": 420}], "resolve": {"scale": {"color": "independent"}}}], "title": "Why does revenue jump before Christmas? (orange = Sep-Nov)", "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json", "datasets": {"data-808173414137235fdcafc1ed3e403b7f": [{"year": 2009, "month": 12, "revenue": 647169, "orders": 1489, "avg_order_value": 434.63, "date": "2009-12-01T00:00:00", "sep_to_nov": false}, {"year": 2010, "month": 1, "revenue": 511000, "orders": 958, "avg_order_value": 533.4, "date": "2010-01-01T00:00:00", "sep_to_nov": false}, {"year": 2010, "month": 2, "revenue": 468743, "orders": 1089, "avg_order_value": 430.43, "date": "2010-02-01T00:00:00", "sep_to_nov": false}, {"year": 2010, "month": 3, "revenue": 631849, "orders": 1496, "avg_order_value": 422.36, "date": "2010-03-01T00:00:00", "sep_to_nov": false}, {"year": 2010, "month": 4, "revenue": 577320, "orders": 1310, "avg_order_value": 440.7, "date": "2010-04-01T00:00:00", "sep_to_nov": false}, {"year": 2010, "month": 5, "revenue": 566203, "orders": 1356, "avg_order_value": 417.55, "date": "2010-05-01T00:00:00", "sep_to_nov": false}, {"year": 2010, "month": 6, "revenue": 594439, "orders": 1469, "avg_order_value": 404.66, "date": "2010-06-01T00:00:00", "sep_to_nov": false}, {"year": 2010, "month": 7, "revenue": 563093, "orders": 1351, "avg_order_value": 416.8, "date": "2010-07-01T00:00:00", "sep_to_nov": false}, {"year": 2010, "month": 8, "revenue": 570359, "orders": 1265, "avg_order_value": 450.88, "date": "2010-08-01T00:00:00", "sep_to_nov": false}, {"year": 2010, "month": 9, "revenue": 743810, "orders": 1645, "avg_order_value": 452.16, "date": "2010-09-01T00:00:00", "sep_to_nov": true}, {"year": 2010, "month": 10, "revenue": 970776, "orders": 2092, "avg_order_value": 464.04, "date": "2010-10-01T00:00:00", "sep_to_nov": true}, {"year": 2010, "month": 11, "revenue": 1097573, "orders": 2549, "avg_order_value": 430.59, "date": "2010-11-01T00:00:00", "sep_to_nov": true}, {"year": 2010, "month": 12, "revenue": 528000, "orders": 1386, "avg_order_value": 380.95, "date": "2010-12-01T00:00:00", "sep_to_nov": false}, {"year": 2011, "month": 1, "revenue": 439471, "orders": 969, "avg_order_value": 453.53, "date": "2011-01-01T00:00:00", "sep_to_nov": false}, {"year": 2011, "month": 2, "revenue": 427240, "orders": 985, "avg_order_value": 433.75, "date": "2011-02-01T00:00:00", "sep_to_nov": false}, {"year": 2011, "month": 3, "revenue": 559229, "orders": 1305, "avg_order_value": 428.53, "date": "2011-03-01T00:00:00", "sep_to_nov": false}, {"year": 2011, "month": 4, "revenue": 421329, "orders": 1135, "avg_order_value": 371.22, "date": "2011-04-01T00:00:00", "sep_to_nov": false}, {"year": 2011, "month": 5, "revenue": 631559, "orders": 1532, "avg_order_value": 412.24, "date": "2011-05-01T00:00:00", "sep_to_nov": false}, {"year": 2011, "month": 6, "revenue": 592506, "orders": 1384, "avg_order_value": 428.11, "date": "2011-06-01T00:00:00", "sep_to_nov": false}, {"year": 2011, "month": 7, "revenue": 582617, "orders": 1316, "avg_order_value": 442.72, "date": "2011-07-01T00:00:00", "sep_to_nov": false}, {"year": 2011, "month": 8, "revenue": 615561, "orders": 1261, "avg_order_value": 488.15, "date": "2011-08-01T00:00:00", "sep_to_nov": false}, {"year": 2011, "month": 9, "revenue": 883503, "orders": 1732, "avg_order_value": 510.11, "date": "2011-09-01T00:00:00", "sep_to_nov": true}, {"year": 2011, "month": 10, "revenue": 957688, "orders": 1893, "avg_order_value": 505.91, "date": "2011-10-01T00:00:00", "sep_to_nov": true}, {"year": 2011, "month": 11, "revenue": 1104158, "orders": 2626, "avg_order_value": 420.47, "date": "2011-11-01T00:00:00", "sep_to_nov": true}], "data-cf6a15a8f1aa3e88f109c9b318802901": [{"year": 2010, "variable": "orders_change", "value": 61.5}, {"year": 2011, "variable": "orders_change", "value": 68.6}, {"year": 2010, "variable": "value_change", "value": 3.7}, {"year": 2011, "variable": "value_change", "value": 10.8}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>
